@@ -1,0 +1,52 @@
+# Compiled binaries
+*.o
+*.out
+a.out
+hh_kernel
+hh_optimized
+*_optimized
+benchmark
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# CUDA
+*.ptx
+*.cubin
+*.fatbin
+
+# Profiling
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+profile*
+*.nvvp
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+test_output/
+results/
+benchmarks/
